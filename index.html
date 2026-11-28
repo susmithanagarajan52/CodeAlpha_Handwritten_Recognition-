@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handwritten Character Recognition | CodeAlpha Project</title>
+<style>
+:root{--accent:#38bdf8;}*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#0b1220;color:#e5edf8;line-height:1.6}
+header{padding:64px 8%;background:linear-gradient(130deg,#14243b,#102c42);border-bottom:1px solid #2d4262}
+.tag{color:var(--accent);font-weight:bold;letter-spacing:2px;text-transform:uppercase}h1{font-size:clamp(2rem,5vw,4rem);line-height:1.12;margin:12px 0}.sub{color:#b8c9dd;font-size:1.15rem;max-width:760px}
+main{max-width:1050px;margin:32px auto;padding:0 22px;display:grid;gap:20px}.panel{background:#111c30;border:1px solid #2d4262;border-radius:18px;padding:24px}
+h2{color:var(--accent);margin-top:0}li{margin:10px 0}.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.step{padding:16px;background:#17263d;border-radius:12px;border-left:4px solid var(--accent)}.note{color:#a9bdd6;font-size:.95rem}
+button{background:var(--accent);border:0;color:#07111e;padding:12px 18px;border-radius:10px;font-weight:bold;cursor:pointer}
+footer{text-align:center;color:#9fb2ca;padding:30px}.pill{display:inline-block;border:1px solid #39516f;padding:5px 10px;border-radius:20px;margin:4px;color:#cfe5fa}
+</style></head><body>
+<header><div class="tag">CodeAlpha • Machine Learning Project</div><h1>Handwritten Character Recognition</h1><p class="sub">A simple explanation of handwritten digit recognition using the MNIST dataset and a Convolutional Neural Network.</p>
+<span class="pill">Python</span><span class="pill">Machine Learning</span><span class="pill">CodeAlpha_Handwritten_Recognition_Website</span></header>
+<main>
+<section class="panel"><h2>Objective</h2><ul><li>Recognize handwritten digits from 0 to 9.</li><li>Use 28 × 28 grayscale MNIST images.</li></ul></section><section class="panel"><h2>Dataset preparation</h2><ul><li>Load MNIST training and test sets.</li><li>Normalize image pixels and reshape images for CNN input.</li></ul></section><section class="panel"><h2>CNN architecture</h2><ul><li>Convolution layers extract image patterns.</li><li>Max pooling reduces dimensions.</li><li>Dense and softmax layers classify the ten digit classes.</li></ul></section><section class="panel"><h2>Training and results</h2><ul><li>Train for five epochs with Adam optimizer.</li><li>Evaluate test accuracy and print a classification report.</li><li>Save the trained model as handwritten_digit_model.keras.</li></ul></section>
+<section class="panel"><h2>Project workflow</h2><div class="steps">
+<div class="step"><b>01 · Load</b><p>Load the dataset.</p></div><div class="step"><b>02 · Prepare</b><p>Prepare the input data.</p></div>
+<div class="step"><b>03 · Train</b><p>Train the machine learning model.</p></div><div class="step"><b>04 · Evaluate</b><p>Measure model performance.</p></div></div></section>
+<section class="panel"><h2>About this website</h2><p>This is a project explanation website that describes the Python program, dataset, model workflow and outputs. The actual machine-learning training and prediction are performed by the Python program, not by this static webpage.</p>
+<p class="note">Educational demonstration only. Do not use this project as a medical diagnostic tool.</p></section>
+</main><footer>Created for CodeAlpha Machine Learning Internship • CodeAlpha_Handwritten_Recognition_Website</footer></body></html>
